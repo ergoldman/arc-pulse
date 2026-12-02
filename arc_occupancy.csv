@@ -48281,3 +48281,6 @@ timestamp,facility_id,facility_name,current,maximum,remaining,pct_full,page_last
 2026-12-02T07:46:16,26541008-adb9-4943-897b-9eeb4e685e97,ARC Access,1996,2500,504,79.8,11:42 PM,50.0,0.0,0
 2026-12-02T07:46:16,4990212a-d51b-4793-bbde-eeeb435b0aa6,Recreation Pool,26,350,324,7.4,11:42 PM,50.0,0.0,0
 2026-12-02T07:46:16,ecd23993-65f6-4f59-9c98-730103abce7b,Rock Wall,20,25,5,80.0,11:42 PM,50.0,0.0,0
+2026-12-02T08:01:09,26541008-adb9-4943-897b-9eeb4e685e97,ARC Access,1997,2500,503,79.9,"Tuesday, December 1 11:57 PM",49.9,0.0,0
+2026-12-02T08:01:09,4990212a-d51b-4793-bbde-eeeb435b0aa6,Recreation Pool,26,350,324,7.4,"Tuesday, December 1 11:57 PM",49.9,0.0,0
+2026-12-02T08:01:09,ecd23993-65f6-4f59-9c98-730103abce7b,Rock Wall,20,25,5,80.0,"Tuesday, December 1 11:57 PM",49.9,0.0,0
