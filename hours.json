@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "updated": "2026-12-17T23:01:40Z",
+  "updated": "2026-12-17T23:16:32Z",
   "arc": {
-    "source": "builtin",
+    "source": "live",
     "regular": {
       "weekday": {
         "open": "05:00",
