@@ -20,7 +20,9 @@
     }
   },
   "2027-01-01": {
-    "ARC Access": {},
+    "ARC Access": {
+      "opening_sent": true
+    },
     "Recreation Pool": {}
   }
 }
